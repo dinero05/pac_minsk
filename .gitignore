@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.shots/
+.chrome-tmp/
+_qa/
+.DS_Store
+*.local
+*.log
+.env
+.env.*
+*_backup_*/
+Thumbs.db
